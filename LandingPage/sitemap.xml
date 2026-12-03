@@ -11,6 +11,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.boostify-pro.com/"/>
   </url>
   <url>
+    <loc>https://www.boostify-pro.com/trabaja</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.boostify-pro.com/llms.txt</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
