@@ -143,8 +143,8 @@ p{text-wrap:pretty}
 .nav[data-open="true"] .mobile-menu{display:block}
 .mobile-menu ul{list-style:none;padding-block:var(--s3)}
 .mobile-menu a{display:block;padding:.8rem 0;text-decoration:none;color:var(--pale);font-family:var(--mono);font-size:var(--t-xs);letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--line-dk-soft)}
-@media(max-width:1180px){.nav-links{gap:.85rem;letter-spacing:.06em}}
-@media(max-width:980px){.nav-links{display:none}.burger{display:block}.nav-end .btn{display:none}}
+@media(max-width:1340px){.nav-links{gap:.85rem;letter-spacing:.06em}}
+@media(max-width:1180px){.nav-links{display:none}.burger{display:block}.nav-end .btn{display:none}}
 
 /* HERO */
 .hero{background:var(--void);color:var(--pale);position:relative;overflow:hidden;padding-block:clamp(3.5rem,8.5vw,6rem) clamp(2.5rem,5vw,4rem)}
@@ -345,7 +345,7 @@ button.btn[disabled]{opacity:.55;cursor:wait}
 .cx-own a{background:linear-gradient(160deg,rgba(233,184,36,.10),rgba(233,184,36,0) 60%),var(--card)}
 .cx-own .cx-k::after{content:" ↗";color:var(--gold)}
 .case-tag[id]{scroll-margin-top:96px}
-.join{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s4) var(--s6);align-items:center;margin-top:var(--s8);padding:var(--s6);border:1px solid var(--line);border-left:3px solid var(--gold);background:var(--card)}
+.join{scroll-margin-top:96px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s4) var(--s6);align-items:center;margin-top:var(--s8);padding:var(--s6);border:1px solid var(--line);border-left:3px solid var(--gold);background:var(--card)}
 .join h3{font-family:var(--display);font-size:clamp(1.25rem,2.2vw,1.6rem);line-height:1.2;margin:0 0 .4rem}
 .join p{margin:0;color:var(--fg-soft);max-width:62ch}.join .acts{display:flex;gap:.6rem;flex-wrap:wrap}
 @media(max-width:760px){.join{grid-template-columns:1fr}}
@@ -383,6 +383,7 @@ button.btn[disabled]{opacity:.55;cursor:wait}
       <a href="#entrega" data-i18n="nav.ent">Entrega</a>
       <a href="#servicios" data-i18n="nav.srv">Servicios</a>
       <a href="#plataforma" data-i18n="nav.plat">Plataforma</a>
+      <a href="#trabaja" data-i18n="nav.job">Trabaja con nosotros</a>
       <a href="#contacto" data-i18n="nav.con">Contacto</a>
     </div>
     <div class="nav-end">
@@ -404,6 +405,7 @@ button.btn[disabled]{opacity:.55;cursor:wait}
       <li><a href="#servicios" data-i18n="nav.srv">Servicios</a></li>
       <li><a href="#plataforma" data-i18n="nav.plat">Plataforma</a></li>
       <li><a href="#consultora" data-i18n="nav.firm">La consultora</a></li>
+      <li><a href="#trabaja" data-i18n="nav.job">Trabaja con nosotros</a></li>
       <li><a href="#contacto" data-i18n="nav.con">Contacto</a></li>
       <li><a href="https://calendly.com/boostifypro-clients/30min" data-i18n="nav.ctaLong">Agendar diagnóstico →</a></li>
     </ul></div>
@@ -808,7 +810,7 @@ button.btn[disabled]{opacity:.55;cursor:wait}
     </div>
     <div class="join rv" id="trabaja">
       <div><h3 data-i18n="j.t">Trabaja con nosotros</h3>
-        <p data-i18n="j.p">Buscamos SDR, BDR, setters, closers y consultores asociados que vendan e implementen sistemas comerciales con IA. Remoto, a comisión, desde Chile, Latinoamérica o España. Postulas con un video de 2 minutos.</p></div>
+        <p data-i18n="j.p">Buscamos SDR, BDR, setters, closers y consultores asociados que vendan e implementen sistemas comerciales con IA. Remoto, desde Chile, Latinoamérica o España. Partes a comisión y, con resultados, pasas a contrato con sueldo fijo más comisión. Postulas con un video de 2 minutos.</p></div>
       <div class="acts"><a class="btn" href="/trabaja" data-cta="trabaja" data-i18n="j.b">Ver ofertas abiertas</a></div>
     </div>
   </div>
@@ -934,7 +936,7 @@ var EN={
 "fo.fmsg":"What's failing today","fo.fhint":"Two or three lines is plenty.",
 "fo.send":"Send<span class='arw' aria-hidden='true'>&#8594;</span>",
 "ck.txt":"We use analytics cookies to understand what content works and improve the site. You can decline and browse just the same.",
-"ck.no":"Decline","ck.yes":"Accept","j.t":"Work with us","j.p":"We are looking for SDRs, BDRs, setters, closers and associate consultants to sell and implement AI-powered sales systems. Remote, commission-based, from Chile, Latin America or Spain. Apply with a 2-minute video.","j.b":"See open roles","ft.job":"Work with us","nav.entLong":"Delivery model","cx.g1":"Jump to a case","cx.g2":"Our own products","cx.k01":"HRTech · Chile","cx.d01":"92 leads and 96 meetings","cx.k02":"Food industry · Chile","cx.d02":"+50% capacity","cx.k03":"Consumer goods · Southern Cone","cx.d03":"Regional pricing","cx.k04":"Retail · Chile","cx.d04":"USD 450k in savings","cx.k05":"Ecommerce · Chile","cx.d05":"-28% cost per order","cx.k06":"B2B SaaS · Agribusiness","cx.d06":"USD 500k from zero","cx.ka":"BoostifyPro platform","cx.da":"AI prospecting, content and avatar. Try it free","cx.kw":"Digital resident card","cx.dw":"A resident card on the phone for municipalities. See the demo","pl.t0":"Prospecting by segment and map","pl.p0":"You define who you sell to and within what radius. The platform finds the companies, the decision-maker and drafts the first message.","pl.t4":"Avatar and video","pl.p4":"Your avatar presents the videos in your voice, so you can post more often without filming every time.",
+"ck.no":"Decline","ck.yes":"Accept","j.t":"Work with us","j.p":"We are looking for SDRs, BDRs, setters, closers and associate consultants to sell and implement AI-powered sales systems. Remote, from Chile, Latin America or Spain. You start on commission and, once you deliver results, move to a contract with a base salary plus commission. Apply with a 2-minute video.","j.b":"See open roles","ft.job":"Work with us","nav.entLong":"Delivery model","cx.g1":"Jump to a case","cx.g2":"Our own products","cx.k01":"HRTech · Chile","cx.d01":"92 leads and 96 meetings","cx.k02":"Food industry · Chile","cx.d02":"+50% capacity","cx.k03":"Consumer goods · Southern Cone","cx.d03":"Regional pricing","cx.k04":"Retail · Chile","cx.d04":"USD 450k in savings","cx.k05":"Ecommerce · Chile","cx.d05":"-28% cost per order","cx.k06":"B2B SaaS · Agribusiness","cx.d06":"USD 500k from zero","cx.ka":"BoostifyPro platform","cx.da":"AI prospecting, content and avatar. Try it free","cx.kw":"Digital resident card","cx.dw":"A resident card on the phone for municipalities. See the demo","pl.t0":"Prospecting by segment and map","pl.p0":"You define who you sell to and within what radius. The platform finds the companies, the decision-maker and drafts the first message.","pl.t4":"Avatar and video","pl.p4":"Your avatar presents the videos in your voice, so you can post more often without filming every time.",
 
 "c5.tag1":"Case 05 · Ecommerce · Chile","c5.tag2":"Operations practice",
 "c5.h1":"The starting point","c5.p1":"A sustainable ecommerce growing faster than its operation could take. Inventory, suppliers, warehousing and nationwide last-mile, all coordinated by hand, with cost per order eating into margin.",
@@ -966,7 +968,7 @@ var EN={
 
 "nav.quien":"Fit","nav.prac":"Practices","nav.met":"Method","nav.cas":"Cases","nav.srv":"Services",
 "nav.firm":"The firm","nav.cta":"Book<span class='arw' aria-hidden='true'>→</span>","nav.ctaLong":"Book a diagnostic →",
-"nav.plat":"Platform","promo.t":"Early access: try our new AI marketing and sales tool for free. Free for the first 50 users.","promo.cta":"I want to be among the first","hero.cta3":"Try the tool for free<span class='arw' aria-hidden='true'>→</span>",
+"nav.plat":"Platform","nav.job":"Work with us","promo.t":"Early access: try our new AI marketing and sales tool for free. Free for the first 50 users.","promo.cta":"I want to be among the first","hero.cta3":"Try the tool for free<span class='arw' aria-hidden='true'>→</span>",
 "pl.eye":"Platform","pl.title":"Want to be among the first to try our new tool? It is free for the first 50 users.",
 "pl.lede":"It is the platform BoostifyPro runs on: it finds prospects by segment and map radius, creates content and videos with your avatar in your voice, and leaves everything ready for you to approve in one click. Create your account and try it.",
 "pl.t1":"Content in your voice","pl.p1":"You ask for it or write it yourself. The system anchors it in real cases from your business.",
