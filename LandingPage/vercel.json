@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/trabaja",
+      "destination": "https://app.boostify-pro.com/beta/empleos"
+    }
+  ]
+}

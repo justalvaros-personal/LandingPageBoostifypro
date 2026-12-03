@@ -345,6 +345,10 @@ button.btn[disabled]{opacity:.55;cursor:wait}
 .cx-own a{background:linear-gradient(160deg,rgba(233,184,36,.10),rgba(233,184,36,0) 60%),var(--card)}
 .cx-own .cx-k::after{content:" ↗";color:var(--gold)}
 .case-tag[id]{scroll-margin-top:96px}
+.join{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s4) var(--s6);align-items:center;margin-top:var(--s8);padding:var(--s6);border:1px solid var(--line);border-left:3px solid var(--gold);background:var(--card)}
+.join h3{font-family:var(--display);font-size:clamp(1.25rem,2.2vw,1.6rem);line-height:1.2;margin:0 0 .4rem}
+.join p{margin:0;color:var(--fg-soft);max-width:62ch}.join .acts{display:flex;gap:.6rem;flex-wrap:wrap}
+@media(max-width:760px){.join{grid-template-columns:1fr}}
 @media(max-width:600px){.cx{grid-template-columns:1fr 1fr}.cx-own{grid-template-columns:1fr}.cx a{padding:.9rem}}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s cubic-bezier(.4,0,.2,1)}
 .js .rv.in{opacity:1;transform:none}
@@ -802,6 +806,11 @@ button.btn[disabled]{opacity:.55;cursor:wait}
         <p data-i18n="f.p3">El objetivo declarado es que la consultora crezca en equipo y que el fundador sea quien impulsa y respalda, sin ser el cuello de botella. Por eso la metodología se documenta desde el primer proyecto y por eso publicamos cifras verificables en vez de logos.</p>
       </div>
     </div>
+    <div class="join rv" id="trabaja">
+      <div><h3 data-i18n="j.t">Trabaja con nosotros</h3>
+        <p data-i18n="j.p">Buscamos SDR, BDR, setters, closers y consultores asociados que vendan e implementen sistemas comerciales con IA. Remoto, a comisión, desde Chile, Latinoamérica o España. Postulas con un video de 2 minutos.</p></div>
+      <div class="acts"><a class="btn" href="/trabaja" data-cta="trabaja" data-i18n="j.b">Ver ofertas abiertas</a></div>
+    </div>
   </div>
 </section>
 
@@ -893,7 +902,7 @@ button.btn[disabled]{opacity:.55;cursor:wait}
 <footer class="foot">
   <div class="wrap foot-in">
     <span data-i18n="ft.l">BoostifyPro SpA · Chile · Proyectos en LATAM y Estados Unidos</span>
-    <span><a href="https://wallet.boostify-pro.com" data-i18n="ft.wallet">Demo: Tarjeta Vecino digital</a> · <a href="https://cl.linkedin.com/in/justalvaro">LinkedIn</a> · <a href="mailto:hola@boostify-pro.com">hola@boostify-pro.com</a></span>
+    <span><a href="https://wallet.boostify-pro.com" data-i18n="ft.wallet">Demo: Tarjeta Vecino digital</a> · <a href="/trabaja" data-i18n="ft.job">Trabaja con nosotros</a> · <a href="https://cl.linkedin.com/in/justalvaro">LinkedIn</a> · <a href="mailto:hola@boostify-pro.com">hola@boostify-pro.com</a></span>
     <span class="foot-legal"><a href="/privacidad" data-href-es="/privacidad" data-href-en="/en/privacy" data-i18n="ft.priv">Privacidad</a> · <a href="/terminos" data-href-es="/terminos" data-href-en="/en/terms" data-i18n="ft.terms">Términos</a> · <a href="/cookies">Cookies</a> · <a href="#" id="ck-pref" data-i18n="ft.pref">Preferencias de cookies</a></span>
   </div>
 </footer>
@@ -925,7 +934,7 @@ var EN={
 "fo.fmsg":"What's failing today","fo.fhint":"Two or three lines is plenty.",
 "fo.send":"Send<span class='arw' aria-hidden='true'>&#8594;</span>",
 "ck.txt":"We use analytics cookies to understand what content works and improve the site. You can decline and browse just the same.",
-"ck.no":"Decline","ck.yes":"Accept","nav.entLong":"Delivery model","cx.g1":"Jump to a case","cx.g2":"Our own products","cx.k01":"HRTech · Chile","cx.d01":"92 leads and 96 meetings","cx.k02":"Food industry · Chile","cx.d02":"+50% capacity","cx.k03":"Consumer goods · Southern Cone","cx.d03":"Regional pricing","cx.k04":"Retail · Chile","cx.d04":"USD 450k in savings","cx.k05":"Ecommerce · Chile","cx.d05":"-28% cost per order","cx.k06":"B2B SaaS · Agribusiness","cx.d06":"USD 500k from zero","cx.ka":"BoostifyPro platform","cx.da":"AI prospecting, content and avatar. Try it free","cx.kw":"Digital resident card","cx.dw":"A resident card on the phone for municipalities. See the demo","pl.t0":"Prospecting by segment and map","pl.p0":"You define who you sell to and within what radius. The platform finds the companies, the decision-maker and drafts the first message.","pl.t4":"Avatar and video","pl.p4":"Your avatar presents the videos in your voice, so you can post more often without filming every time.",
+"ck.no":"Decline","ck.yes":"Accept","j.t":"Work with us","j.p":"We are looking for SDRs, BDRs, setters, closers and associate consultants to sell and implement AI-powered sales systems. Remote, commission-based, from Chile, Latin America or Spain. Apply with a 2-minute video.","j.b":"See open roles","ft.job":"Work with us","nav.entLong":"Delivery model","cx.g1":"Jump to a case","cx.g2":"Our own products","cx.k01":"HRTech · Chile","cx.d01":"92 leads and 96 meetings","cx.k02":"Food industry · Chile","cx.d02":"+50% capacity","cx.k03":"Consumer goods · Southern Cone","cx.d03":"Regional pricing","cx.k04":"Retail · Chile","cx.d04":"USD 450k in savings","cx.k05":"Ecommerce · Chile","cx.d05":"-28% cost per order","cx.k06":"B2B SaaS · Agribusiness","cx.d06":"USD 500k from zero","cx.ka":"BoostifyPro platform","cx.da":"AI prospecting, content and avatar. Try it free","cx.kw":"Digital resident card","cx.dw":"A resident card on the phone for municipalities. See the demo","pl.t0":"Prospecting by segment and map","pl.p0":"You define who you sell to and within what radius. The platform finds the companies, the decision-maker and drafts the first message.","pl.t4":"Avatar and video","pl.p4":"Your avatar presents the videos in your voice, so you can post more often without filming every time.",
 
 "c5.tag1":"Case 05 · Ecommerce · Chile","c5.tag2":"Operations practice",
 "c5.h1":"The starting point","c5.p1":"A sustainable ecommerce growing faster than its operation could take. Inventory, suppliers, warehousing and nationwide last-mile, all coordinated by hand, with cost per order eating into margin.",
